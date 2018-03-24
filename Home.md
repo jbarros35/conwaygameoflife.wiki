@@ -10,4 +10,20 @@ Welcome to the Conway's IOS Game of life wiki!
 
 https://en.wikipedia.org/wiki/Conway's_Game_of_Life
 
+Some interesting patterns to observe
+
+Those are fixed, won't change after generations and if there are only those in the space game will stop and won't continue.
 ![block](https://upload.wikimedia.org/wikipedia/commons/9/96/Game_of_life_block_with_border.svg)
+![Beehive](https://upload.wikimedia.org/wikipedia/commons/6/67/Game_of_life_beehive.svg)
+![Loaf](https://upload.wikimedia.org/wikipedia/commons/f/f4/Game_of_life_loaf.svg)
+![Boat](https://upload.wikimedia.org/wikipedia/commons/7/7f/Game_of_life_boat.svg)
+![Flower](https://en.wikipedia.org/wiki/Conway's_Game_of_Life#/media/File:Game_of_life_flower.svg)
+
+Those patterns displays "movement" are dynamic but still will stops the game if there are only like those
+![Blinker](https://upload.wikimedia.org/wikipedia/commons/9/95/Game_of_life_blinker.gif)
+![Toad](https://en.wikipedia.org/wiki/Conway's_Game_of_Life#/media/File:Game_of_life_toad.gif)
+![Beacon](https://en.wikipedia.org/wiki/Conway's_Game_of_Life#/media/File:Game_of_life_beacon.gif)
+
+Gliders, they moves around the space, game can continue with them
+![Glider](https://en.wikipedia.org/wiki/Conway's_Game_of_Life#/media/File:Game_of_life_animated_glider.gif)
+![Glider 2](https://en.wikipedia.org/wiki/Conway's_Game_of_Life#/media/File:Game_of_life_animated_LWSS.gif)
