@@ -17,7 +17,7 @@ Those are fixed, won't change after generations and if there are only those in t
 ![Beehive](https://upload.wikimedia.org/wikipedia/commons/6/67/Game_of_life_beehive.svg)
 ![Loaf](https://upload.wikimedia.org/wikipedia/commons/f/f4/Game_of_life_loaf.svg)
 ![Boat](https://upload.wikimedia.org/wikipedia/commons/7/7f/Game_of_life_boat.svg)
-![Flower](https://en.wikipedia.org/wiki/Conway's_Game_of_Life#/media/File:Game_of_life_flower.svg)
+![Flower](https://upload.wikimedia.org/wikipedia/commons/3/31/Game_of_life_flower.svg)
 
 Those patterns displays "movement" are dynamic but still will stops the game if there are only like those
 ![Blinker](https://upload.wikimedia.org/wikipedia/commons/9/95/Game_of_life_blinker.gif)
