@@ -21,9 +21,9 @@ Those are fixed, won't change after generations and if there are only those in t
 
 Those patterns displays "movement" are dynamic but still will stops the game if there are only like those
 ![Blinker](https://upload.wikimedia.org/wikipedia/commons/9/95/Game_of_life_blinker.gif)
-![Toad](https://en.wikipedia.org/wiki/Conway's_Game_of_Life#/media/File:Game_of_life_toad.gif)
-![Beacon](https://en.wikipedia.org/wiki/Conway's_Game_of_Life#/media/File:Game_of_life_beacon.gif)
+![Toad](https://upload.wikimedia.org/wikipedia/commons/1/12/Game_of_life_toad.gif)
+![Beacon](https://upload.wikimedia.org/wikipedia/commons/1/1c/Game_of_life_beacon.gif)
 
 Gliders, they moves around the space, game can continue with them
-![Glider](https://en.wikipedia.org/wiki/Conway's_Game_of_Life#/media/File:Game_of_life_animated_glider.gif)
-![Glider 2](https://en.wikipedia.org/wiki/Conway's_Game_of_Life#/media/File:Game_of_life_animated_LWSS.gif)
+![Glider](https://upload.wikimedia.org/wikipedia/commons/f/f2/Game_of_life_animated_glider.gif)
+![Glider 2](https://upload.wikimedia.org/wikipedia/commons/3/37/Game_of_life_animated_LWSS.gif)
